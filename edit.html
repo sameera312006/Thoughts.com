@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<form method="POST">
+    <textarea name="text" class="form-control mb-3" rows="4">{{ thought.text }}</textarea>
+    <button class="btn btn-primary">Update Thought</button>
+</form>
+
+{% endblock %}

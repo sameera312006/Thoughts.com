@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+
+{% for thought in thoughts %}
+<div class="card mb-3 shadow-sm">
+    <div class="card-body">
+        <p class="fs-5">{{ thought.text }}</p>
+        <a href="/edit/{{ thought.id }}" class="btn btn-sm btn-outline-secondary">Edit</a>
+        <a href="/delete/{{ thought.id }}" class="btn btn-sm btn-outline-danger">Delete</a>
+    </div>
+</div>
+{% endfor %}
+
+{% endblock %}

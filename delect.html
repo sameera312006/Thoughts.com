@@ -1,0 +1,6 @@
+@app.route('/delete/<int:id>')
+def delete(id):
+    blog = Blog.query.get(id)
+    db.session.delete(blog)
+    db.session.commit()
+    return redirect('/dashboard')
